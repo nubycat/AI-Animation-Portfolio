@@ -6,6 +6,17 @@ A curated showcase of my ongoing animation work in Blender: stylized character m
 
 This is a deliberately small selection of rendered outputs from a larger production library. The full project is in development; editable assets, source files, internal documentation and production tools are intentionally excluded. More examples and a live walkthrough can be shared on request.
 
+## Animation showreel
+
+Selected work-in-progress motion studies (MP4; open or download each file):
+
+- [Character motion — Lyokha](media/characters/lyokha-basic-movements.mp4): idle, walking, brisk walking, running and stopping, turns, sitting and standing up.
+- [Litter collection robot](media/robots/litter-collector-demo.mp4): grasping and placing litter into its bin.
+- [Humanoid robot](media/robots/humanoid-motion.mp4): articulated motion, fluid movement and a backflip.
+- [Robot motion showcase](media/robots/robot-motion-showcase.mp4): five different robots demonstrating locomotion and movement.
+
+The data used in this project was obtained from mocap.cs.cmu.edu.
+
 ## Robotics & motion
 
 | Litter collection robot | Collection action |
@@ -14,7 +25,7 @@ This is a deliberately small selection of rendered outputs from a larger product
 
 A four-arm robot with articulated grippers, a collection bin and omnidirectional locomotion.
 
-**[Watch the litter collection animation (MP4)](media/robots/litter-collector-demo.mp4)**
+**[Open or download the litter collection animation (MP4)](media/robots/litter-collector-demo.mp4)**
 
 | Humanoid robot | Camera drone |
 | :---: | :---: |
